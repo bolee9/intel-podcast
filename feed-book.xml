@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>认知觉醒 · 有声书</title>
+<link>https://bolee9.github.io/intel-podcast</link>
+<language>zh-cn</language>
+<description>《认知觉醒：开启自我改变的原动力》周岭，全32集，AI朗读。</description>
+<itunes:author>周岭</itunes:author>
+<itunes:image href="https://bolee9.github.io/intel-podcast/book/cover.jpg"/>
+<itunes:category text="Education"/>
+<itunes:explicit>false</itunes:explicit>
+<item>
+<title>第1集 自序 开启自我改变的原动力</title>
+<description>《认知觉醒》周岭 · 自序 开启自我改变的原动力</description>
+<pubDate>Sun, 27 Dec 2026 07:57:24 +0800</pubDate>
+<enclosure url="https://bolee9.github.io/intel-podcast/book/ep01.mp3" length="9343844" type="audio/mpeg"/>
+<guid isPermaLink="false">renzhi-juexing-ep01</guid>
+<itunes:duration>09:42</itunes:duration>
+<itunes:episode>1</itunes:episode>
+</item>
+</channel>
+</rss>
