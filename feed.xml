@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>全球财经与科技情报日报</title>
+<link>https://bolee9.github.io/intel-podcast</link>
+<language>zh-cn</language>
+<description>中国与全球双视角财经科技情报：每日早报、晚间简报、趋势周报，男女双主播播报。</description>
+<itunes:author>AI情报中心</itunes:author>
+<itunes:image href="https://bolee9.github.io/intel-podcast/cover.jpg"/>
+<itunes:category text="Business"/>
+<itunes:explicit>false</itunes:explicit>
+<item>
+<title>情报日报语音版 2026-12-26（试播期）</title>
+<description>S级新闻、中国政策、全球宏观、金融市场、AI科技、加密货币、风险与机会。</description>
+<pubDate>Sun, 27 Dec 2026 00:45:58 +0800</pubDate>
+<enclosure url="https://bolee9.github.io/intel-podcast/episodes/2026-12-26-voice-v2-final.mp3" length="4103343" type="audio/mpeg"/>
+<guid isPermaLink="false">intel-2026-12-26-daily</guid>
+<itunes:duration>04:16</itunes:duration>
+</item>
+</channel>
+</rss>
