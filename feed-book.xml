@@ -189,5 +189,14 @@
 <itunes:duration>10:30</itunes:duration>
 <itunes:episode>20</itunes:episode>
 </item>
+<item>
+<title>第21集 第六章 行动力——没有行动世界只是个概念（3/3）</title>
+<description>《认知觉醒》周岭 · 第六章 行动力——没有行动世界只是个概念</description>
+<pubDate>Sun, 27 Dec 2026 08:43:38 +0800</pubDate>
+<enclosure url="https://bolee9.github.io/intel-podcast/book/ep21.mp3" length="8537060" type="audio/mpeg"/>
+<guid isPermaLink="false">renzhi-juexing-ep21</guid>
+<itunes:duration>08:52</itunes:duration>
+<itunes:episode>21</itunes:episode>
+</item>
 </channel>
 </rss>
