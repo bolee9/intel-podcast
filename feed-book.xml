@@ -261,5 +261,14 @@
 <itunes:duration>10:54</itunes:duration>
 <itunes:episode>28</itunes:episode>
 </item>
+<item>
+<title>第29集 第八章 早冥读写跑，人生五件套（5/5）</title>
+<description>《认知觉醒》周岭 · 第八章 早冥读写跑，人生五件套</description>
+<pubDate>Sun, 27 Dec 2026 08:54:34 +0800</pubDate>
+<enclosure url="https://bolee9.github.io/intel-podcast/book/ep29.mp3" length="6523364" type="audio/mpeg"/>
+<guid isPermaLink="false">renzhi-juexing-ep29</guid>
+<itunes:duration>06:46</itunes:duration>
+<itunes:episode>29</itunes:episode>
+</item>
 </channel>
 </rss>
