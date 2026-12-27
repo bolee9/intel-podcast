@@ -198,5 +198,14 @@
 <itunes:duration>08:52</itunes:duration>
 <itunes:episode>21</itunes:episode>
 </item>
+<item>
+<title>第22集 第七章 情绪力——情绪是多角度看问题的智慧（1/3）</title>
+<description>《认知觉醒》周岭 · 第七章 情绪力——情绪是多角度看问题的智慧</description>
+<pubDate>Sun, 27 Dec 2026 08:44:56 +0800</pubDate>
+<enclosure url="https://bolee9.github.io/intel-podcast/book/ep22.mp3" length="10577252" type="audio/mpeg"/>
+<guid isPermaLink="false">renzhi-juexing-ep22</guid>
+<itunes:duration>10:59</itunes:duration>
+<itunes:episode>22</itunes:episode>
+</item>
 </channel>
 </rss>
