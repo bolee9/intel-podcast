@@ -99,5 +99,14 @@
 <itunes:duration>06:38</itunes:duration>
 <itunes:episode>10</itunes:episode>
 </item>
+<item>
+<title>第11集 第五章 学习力——学习不是一味地努力（1/8）</title>
+<description>《认知觉醒》周岭 · 第五章 学习力——学习不是一味地努力</description>
+<pubDate>Sun, 27 Dec 2026 08:30:52 +0800</pubDate>
+<enclosure url="https://bolee9.github.io/intel-podcast/book/ep11.mp3" length="10405988" type="audio/mpeg"/>
+<guid isPermaLink="false">renzhi-juexing-ep11</guid>
+<itunes:duration>10:49</itunes:duration>
+<itunes:episode>11</itunes:episode>
+</item>
 </channel>
 </rss>
