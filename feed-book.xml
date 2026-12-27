@@ -243,5 +243,14 @@
 <itunes:duration>10:46</itunes:duration>
 <itunes:episode>26</itunes:episode>
 </item>
+<item>
+<title>第27集 第八章 早冥读写跑，人生五件套（3/5）</title>
+<description>《认知觉醒》周岭 · 第八章 早冥读写跑，人生五件套</description>
+<pubDate>Sun, 27 Dec 2026 08:52:26 +0800</pubDate>
+<enclosure url="https://bolee9.github.io/intel-podcast/book/ep27.mp3" length="10788452" type="audio/mpeg"/>
+<guid isPermaLink="false">renzhi-juexing-ep27</guid>
+<itunes:duration>11:12</itunes:duration>
+<itunes:episode>27</itunes:episode>
+</item>
 </channel>
 </rss>
