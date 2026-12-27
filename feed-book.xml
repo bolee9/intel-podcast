@@ -270,5 +270,14 @@
 <itunes:duration>06:46</itunes:duration>
 <itunes:episode>29</itunes:episode>
 </item>
+<item>
+<title>第30集 结语 一流的生活不是富有，而是觉知（1/2）</title>
+<description>《认知觉醒》周岭 · 结语 一流的生活不是富有，而是觉知</description>
+<pubDate>Sun, 27 Dec 2026 08:56:00 +0800</pubDate>
+<enclosure url="https://bolee9.github.io/intel-podcast/book/ep30.mp3" length="10828388" type="audio/mpeg"/>
+<guid isPermaLink="false">renzhi-juexing-ep30</guid>
+<itunes:duration>11:15</itunes:duration>
+<itunes:episode>30</itunes:episode>
+</item>
 </channel>
 </rss>
