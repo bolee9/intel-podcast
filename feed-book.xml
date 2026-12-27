@@ -171,5 +171,14 @@
 <itunes:duration>07:17</itunes:duration>
 <itunes:episode>18</itunes:episode>
 </item>
+<item>
+<title>第19集 第六章 行动力——没有行动世界只是个概念（1/3）</title>
+<description>《认知觉醒》周岭 · 第六章 行动力——没有行动世界只是个概念</description>
+<pubDate>Sun, 27 Dec 2026 08:41:15 +0800</pubDate>
+<enclosure url="https://bolee9.github.io/intel-podcast/book/ep19.mp3" length="10222052" type="audio/mpeg"/>
+<guid isPermaLink="false">renzhi-juexing-ep19</guid>
+<itunes:duration>10:37</itunes:duration>
+<itunes:episode>19</itunes:episode>
+</item>
 </channel>
 </rss>
