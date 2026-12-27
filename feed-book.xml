@@ -18,5 +18,14 @@
 <itunes:duration>09:42</itunes:duration>
 <itunes:episode>1</itunes:episode>
 </item>
+<item>
+<title>第2集 第一章 大脑——一切问题的起源（1/3）</title>
+<description>《认知觉醒》周岭 · 第一章 大脑——一切问题的起源</description>
+<pubDate>Sun, 27 Dec 2026 08:05:26 +0800</pubDate>
+<enclosure url="https://bolee9.github.io/intel-podcast/book/ep02.mp3" length="11980388" type="audio/mpeg"/>
+<guid isPermaLink="false">renzhi-juexing-ep02</guid>
+<itunes:duration>12:27</itunes:duration>
+<itunes:episode>2</itunes:episode>
+</item>
 </channel>
 </rss>
