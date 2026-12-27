@@ -63,5 +63,14 @@
 <itunes:duration>13:07</itunes:duration>
 <itunes:episode>6</itunes:episode>
 </item>
+<item>
+<title>第7集 第三章 元认知——人类的终极能力（1/2）</title>
+<description>《认知觉醒》周岭 · 第三章 元认知——人类的终极能力</description>
+<pubDate>Sun, 27 Dec 2026 08:15:06 +0800</pubDate>
+<enclosure url="https://bolee9.github.io/intel-podcast/book/ep07.mp3" length="11817956" type="audio/mpeg"/>
+<guid isPermaLink="false">renzhi-juexing-ep07</guid>
+<itunes:duration>12:17</itunes:duration>
+<itunes:episode>7</itunes:episode>
+</item>
 </channel>
 </rss>
