@@ -10,6 +10,14 @@
 <itunes:category text="Business"/>
 <itunes:explicit>false</itunes:explicit>
 <item>
+<title>情报晚间简报 2026-12-30</title>
+<description>海湾航运袭击扩至吉赞与富查伊拉、油价跌逾2%；外卖补贴十条与反间谍法实施条例落地；A股三连阳、港股涨1.01%。今晚EIA库存、明晨FOMC纪要与中国PMI。</description>
+<pubDate>Wed, 30 Dec 2026 21:05:20 +0800</pubDate>
+<enclosure url="https://cdn.jsdelivr.net/gh/bolee9/intel-podcast@main/episodes/2026-12-30-evening-voice-final.mp3" length="2905647" type="audio/mpeg"/>
+<guid isPermaLink="false">intel-2026-12-30-evening</guid>
+<itunes:duration>03:01</itunes:duration>
+</item>
+<item>
 <title>情报日报 2026-12-30</title>
 <description>安理会古巴会议无决议、霍尔木兹LNG船受击获确认，美债收益率升至5.064%，中国促内需组合拳落地。</description>
 <pubDate>Wed, 30 Dec 2026 08:03:17 +0800</pubDate>
