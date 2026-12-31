@@ -10,6 +10,14 @@
 <itunes:category text="Business"/>
 <itunes:explicit>false</itunes:explicit>
 <item>
+<title>情报晚间简报 2026-12-31</title>
+<description>伊朗外长称装填待命、WTI涨逾5%突破80美元；美国铜关税与中国汽车禁令同日落地；金融三法通过、PMI边际回升，A股普涨收官。</description>
+<pubDate>Thu, 31 Dec 2026 21:03:49 +0800</pubDate>
+<enclosure url="https://cdn.jsdelivr.net/gh/bolee9/intel-podcast@main/episodes/2026-12-31-evening-voice-final.mp3" length="3122991" type="audio/mpeg"/>
+<guid isPermaLink="false">intel-2026-12-31-evening</guid>
+<itunes:duration>03:15</itunes:duration>
+</item>
+<item>
 <title>情报日报 2026-12-31</title>
 <description>美联储纪要鹰派、特朗普权衡对伊行动，中国稳市与国补加码，AI安全成为主线。</description>
 <pubDate>Thu, 31 Dec 2026 08:03:00 +0800</pubDate>
