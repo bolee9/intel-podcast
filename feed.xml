@@ -10,6 +10,14 @@
 <itunes:category text="Business"/>
 <itunes:explicit>false</itunes:explicit>
 <item>
+<title>情报晚间简报 2027-01-01</title>
+<description>霍尔木兹油轮事件出现UKMTO独立通报，中方就美国网联汽车法案预告反制，橱柜关税翻倍至50%，中国车企公布2026年成绩单，BTC跌破5万美元。市场休市，1月4日重开定价。</description>
+<pubDate>Fri, 01 Jan 2027 21:05:46 +0800</pubDate>
+<enclosure url="https://cdn.jsdelivr.net/gh/bolee9/intel-podcast@main/episodes/2027-01-01-evening-voice-final.mp3" length="2897967" type="audio/mpeg"/>
+<guid isPermaLink="false">intel-2027-01-01-evening</guid>
+<itunes:duration>03:01</itunes:duration>
+</item>
+<item>
 <title>情报日报 2027-01-01</title>
 <description>美伊对峙推油价、美国铜与汽车双关税、美债冲上5.2%，中国PMI微升</description>
 <pubDate>Fri, 01 Jan 2027 08:02:22 +0800</pubDate>
