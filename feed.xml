@@ -10,6 +10,14 @@
 <itunes:category text="Business"/>
 <itunes:explicit>false</itunes:explicit>
 <item>
+<title>情报晚间简报 2027-01-02</title>
+<description>白天增量：打击扩到炼油石化设施、纳坦兹再遭大规模打击、航运威胁升至极危，原油暗盘逼近100美元，BTC跌至47013.5美元。</description>
+<pubDate>Sat, 02 Jan 2027 21:03:22 +0800</pubDate>
+<enclosure url="https://cdn.jsdelivr.net/gh/bolee9/intel-podcast@main/episodes/2027-01-02-evening-voice-final.mp3" length="3091119" type="audio/mpeg"/>
+<guid isPermaLink="false">intel-2027-01-02-evening</guid>
+<itunes:duration>03:13</itunes:duration>
+</item>
+<item>
 <title>情报日报 2027-01-02</title>
 <description>美以打击伊朗、原油暗盘涨超5%，中国两新首批890亿元下达，BTC跌至47417美元</description>
 <pubDate>Sat, 02 Jan 2027 08:01:59 +0800</pubDate>
