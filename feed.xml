@@ -10,6 +10,14 @@
 <itunes:category text="Business"/>
 <itunes:explicit>false</itunes:explicit>
 <item>
+<title>情报日报 2027-01-02</title>
+<description>美以打击伊朗、原油暗盘涨超5%，中国两新首批890亿元下达，BTC跌至47417美元</description>
+<pubDate>Sat, 02 Jan 2027 08:01:59 +0800</pubDate>
+<enclosure url="https://cdn.jsdelivr.net/gh/bolee9/intel-podcast@main/episodes/2027-01-02-voice-final.mp3" length="2119263" type="audio/mpeg"/>
+<guid isPermaLink="false">intel-2027-01-02-daily</guid>
+<itunes:duration>03:59</itunes:duration>
+</item>
+<item>
 <title>情报晚间简报 2027-01-01</title>
 <description>霍尔木兹油轮事件出现UKMTO独立通报，中方就美国网联汽车法案预告反制，橱柜关税翻倍至50%，中国车企公布2026年成绩单，BTC跌破5万美元。市场休市，1月4日重开定价。</description>
 <pubDate>Fri, 01 Jan 2027 21:05:46 +0800</pubDate>
